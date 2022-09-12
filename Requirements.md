@@ -1,5 +1,5 @@
-1. Poll owner can create poll topic and add choice for vote.
-1. User can answer poll by select the choice given by poll owner.
-1. User and poll owner can see vote result for each choice and number of total voter at that time.
-1. Poll owner can set starting time for poll to start.
-1. Poll owner can set ending time for poll to close.
+1. Web application can display a list of recent available poll questions.
+1. Each poll questions have their own page with contain a list of choice for vote.
+1. Voter can vote by select choice from list and click submit then the vote value of that choice increase by 1.
+1. After vote, voter can see a result of total vote for each choice.
+1. Poll question can be set publish date and will available after that date.
