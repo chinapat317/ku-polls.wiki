@@ -32,5 +32,5 @@ After Iteration 1 web application should be able to does all features in this it
 1. All navigation links work correctly.
 1. Application has some CSS styling and text is easy to read.
 1. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
-1. All code committed to Github on iteration1 branch and merged into master
+1. All code committed to Github on iteration1 branch and merged into master  
 #Retrospective Summary
