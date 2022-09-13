@@ -15,5 +15,22 @@ After Iteration 1 web application should be able to does all features in this it
    * Homepage (index) deisplays a list of polls questions with link to each question.
    * Question detail page displays poll question and list of choices with a way of selecting a choice.
    * Results page displays vote totals for a particular question, with navigation links.
-1.
+1. Implement the view for home page and start of question detail page
+1. Implement a web form for question detail page, and back-end to handle the form submission and record a vote
+1. Write Unit Tests.
+   * Test that question is not displayed before publish date.
+   * Test that question is displayed after the publish date.
+   * Test that index page displays correctly even if no poll questions available
+   * Test that "votes" are counted correctly.
+1. Add CSS styling.
+1. Add at least 2 interesting questions to the application.
 # Evaluation Criteria  
+1. Application runs, displays list of current poll questions.
+1. User can select a poll question, see a list of choices, select a choice, and submit his choice. His selection is added to the "vote" count for the selected choice.
+1. After user submits his choice, application shows vote totals for each answer to a question.
+1. Application passes all unit tests.
+1. All navigation links work correctly.
+1. Application has some CSS styling and text is easy to read.
+1. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
+1. All code committed to Github on iteration1 branch and merged into master
+#Retrospective Summary
