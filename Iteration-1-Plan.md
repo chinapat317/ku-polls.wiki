@@ -39,3 +39,4 @@ After Iteration 1 web application should be able to does all features in this it
 * Learn to create web template with HTML language.
 * Learn to use shell to test manage.py.
 * Learn to setup admin page and add user to web application by command line.
+* Learn to use django test module.
