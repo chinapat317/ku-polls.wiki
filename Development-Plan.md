@@ -12,6 +12,7 @@
 ### Milestone  
 1. Application displays a list of active polls and allows voting on each poll.
 1. Application shows total "votes" for each choice in a poll. Results are persistent across restart.
-1. Application allow to create a poll and set it's publication date.  
+1. Application allow to create a poll and set it's publication date.
+### [more information](iteration1+plan)
 
 
