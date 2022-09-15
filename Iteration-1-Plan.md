@@ -1,5 +1,5 @@
 # Goal
-After Iteration 1 web application should be able to does all features in this iteration and able to enter from outside of local network.   
+After Iteration 1 web application should be able to does all features in this iteration.   
 # Features  
 * Display a page show a list of available poll questions
 * The publish date can be set on the poll question and question will be available after published date.
