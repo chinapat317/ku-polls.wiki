@@ -1,12 +1,12 @@
-#Goal  
+# Goal  
 After Iteration 2 each poll question can set end date for voting which make that poll question unable to voted anymore. At ***localhost:port*** page now will redirect visitors to polls index page instead.
 #Feature
 * Each poll question will now able to set end of published date. Voters can't vote after ending date.
 * Visitors can view results without voting.
 * Question's detail page now has button to return to index page.
 * In result page, No **vote again** button anymore.
-#Tasks  
-> 
+# Tasks  
+> [for taskboard](https://github.com/users/chinapat317/projects/2/views/5)
 1. Create Iteration 2 Plan wiki page and taskboard in project. 
 1. In the Question class, add an end_date attribute that is the ending date for voting.
 1. In the Question class, add two methods.
