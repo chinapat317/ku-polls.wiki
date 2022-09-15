@@ -23,7 +23,6 @@ After Iteration 1 web application should be able to does all features in this it
    * Test that question is displayed after the published date.
    * Test that index page displays correctly even if no poll questions available
    * Test that "votes" are counted correctly.
-1. Add CSS styling.
 1. Add at least 2 interesting questions to the application.
 # Evaluation Criteria  
 1. Application runs, displays list of current poll questions.
