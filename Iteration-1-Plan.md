@@ -9,7 +9,7 @@ After Iteration 1 web application should be able to does all features in this it
 * Poll questions and choices are save in database after create.
 * Poll questions can be created by admin page.
 # Tasks 
-> [For task board](iteration+1+Plan)
+> [For task board](https://github.com/users/chinapat317/projects/2/views/2)
 1. Create a task board on Github for this iteration and enter tasks.
 1. Create a polls application with Question and Choice model classes. 
 1. Design the UI and navigation.
