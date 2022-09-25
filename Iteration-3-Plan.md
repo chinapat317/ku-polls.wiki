@@ -13,3 +13,4 @@ the Web application can login by visitor then vote.
 * Create template for login page.
 * Create template for sign up page.
 * Add user status to show in Index template.
+* show message in login page if redirect from detail page.
