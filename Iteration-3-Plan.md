@@ -9,4 +9,7 @@ the Web application can login by visitor then vote.
 * Add a link to “Login” or “Logout” to the polls index page.
 # Tasks
 * Create vote model in model.py
-* 
+* Add account url pattern to url.py
+* Create template for login page.
+* Create template for sign up page.
+* Add user status to show in Index template.
